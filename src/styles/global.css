@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F7F7F4;
+  --surface: #FFFFFF;
+  --ink: #171717;
+  --muted: #707070;
+  --border: #DDDDD8;
+  --accent: #2447D8;
+  --success: #17845B;
+  --warning: #D99A24;
+  --danger: #D94343;
+  --sidebar-bg: #17191D;
+  --sidebar-text: #F7F7F4;
+  --sidebar-muted: #9A9DA6;
+  --sidebar-border: #272A31;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-data {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Swiss hairline scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #C5C5BF;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9E9E98;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
